@@ -1,0 +1,104 @@
+<div class="container mt-4">
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+
+    <h2>Employee Management</h2>
+
+    <div>
+
+      <button
+        class="btn btn-primary me-2"
+        routerLink="/manage-leaves">
+
+        Leave Requests
+
+      </button>
+
+      <button
+        class="btn btn-success me-2"
+        (click)="goToAddEmployee()">
+
+        + Add Employee
+
+      </button>
+
+      <button
+        class="btn btn-danger"
+        (click)="logout()">
+
+        Logout
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <table class="table table-bordered table-hover">
+
+    <thead class="table-dark">
+
+      <tr>
+
+        <th>ID</th>
+        <th>Code</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Department</th>
+        <th>Designation</th>
+        <th>Manager</th>
+        <th>Actions</th>
+
+      </tr>
+
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let employee of employees">
+
+        <td>{{ employee.employeeId }}</td>
+        <td>{{ employee.employeeCode }}</td>
+        <td>{{ employee.name }}</td>
+        <td>{{ employee.email }}</td>
+        <td>{{ employee.department }}</td>
+        <td>{{ employee.designation }}</td>
+        <td>{{ employee.manager }}</td>
+
+        <td>
+
+          <button
+            class="btn btn-warning btn-sm me-2"
+            (click)="editEmployee(employee.employeeId)">
+
+            Edit
+
+          </button>
+
+          <button
+            class="btn btn-danger btn-sm"
+            (click)="deleteEmployee(employee.employeeId)">
+
+            Delete
+
+          </button>
+
+        </td>
+
+      </tr>
+
+      <tr *ngIf="employees.length === 0">
+
+        <td colspan="8" class="text-center">
+
+          No Employees Found
+
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

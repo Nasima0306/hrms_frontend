@@ -1,0 +1,54 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-5">
+
+      <div class="card shadow">
+
+        <div class="card-header bg-primary text-white text-center">
+          <h3>HRMS Login</h3>
+        </div>
+
+        <div class="card-body">
+
+          <div class="mb-3">
+            <label class="form-label">Role</label>
+            <select class="form-select" [(ngModel)]="selectedRole">
+              <option value="MANAGER">Manager</option>
+              <option value="EMPLOYEE">Employee</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Username</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter username"
+              [(ngModel)]="loginRequest.username">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input
+              type="password"
+              class="form-control"
+              placeholder="Enter password"
+              [(ngModel)]="loginRequest.password">
+          </div>
+
+          <button class="btn btn-primary w-100"
+                  (click)="login()">
+            Login
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

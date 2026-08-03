@@ -1,0 +1,113 @@
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-success text-white">
+            <h2>Add Employee</h2>
+        </div>
+
+        <div class="card-body">
+
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="employee.username">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input
+                    type="password"
+                    class="form-control"
+                    [(ngModel)]="employee.password">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Employee Code</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="employee.employeeCode">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="employee.name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input
+                    type="email"
+                    class="form-control"
+                    [(ngModel)]="employee.email">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Mobile</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="employee.mobile">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Designation</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    [(ngModel)]="employee.designation">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Salary</label>
+                <input
+                    type="number"
+                    class="form-control"
+                    [(ngModel)]="employee.salary">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Department ID</label>
+                <input
+                    type="number"
+                    class="form-control"
+                    [(ngModel)]="employee.departmentId">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Manager ID</label>
+                <input
+                    type="number"
+                    class="form-control"
+                    [(ngModel)]="employee.managerId">
+            </div>
+
+            <div class="mt-4">
+
+                <button
+                    type="button"
+                    class="btn btn-success me-2"
+                    (click)="saveEmployee()">
+                    Save Employee
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    routerLink="/manager-dashboard">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
